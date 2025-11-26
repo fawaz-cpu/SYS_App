@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SYS_App", "SYS_App\SYS_App.csproj", "{244E3913-8335-4654-8EAA-F7C69B12A8E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SYS_App_BL", "SYS_App_BL\SYS_App_BL.csproj", "{C837E74C-BB6E-425C-BE57-4FF3D6293F21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SYS_App_CS", "SYS_App_CS\SYS_App_CS.csproj", "{34CD6244-442A-40F5-818D-1D652C39D45B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{244E3913-8335-4654-8EAA-F7C69B12A8E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{244E3913-8335-4654-8EAA-F7C69B12A8E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{244E3913-8335-4654-8EAA-F7C69B12A8E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{244E3913-8335-4654-8EAA-F7C69B12A8E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C837E74C-BB6E-425C-BE57-4FF3D6293F21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C837E74C-BB6E-425C-BE57-4FF3D6293F21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C837E74C-BB6E-425C-BE57-4FF3D6293F21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C837E74C-BB6E-425C-BE57-4FF3D6293F21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34CD6244-442A-40F5-818D-1D652C39D45B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34CD6244-442A-40F5-818D-1D652C39D45B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34CD6244-442A-40F5-818D-1D652C39D45B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34CD6244-442A-40F5-818D-1D652C39D45B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D14E8FA5-2764-4CCC-A54E-FD14C5E6A380}
+	EndGlobalSection
+EndGlobal
